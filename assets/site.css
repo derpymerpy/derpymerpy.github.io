@@ -52,21 +52,30 @@ body {
   font: 1rem/1.55 var(--sans);
 }
 .portfolio { position: relative; isolation: isolate; background: var(--paper) var(--wash-layer) no-repeat; }
-.contour-backdrop { position: absolute; inset: 0; overflow: hidden; pointer-events: none; z-index: -1; }
+.contour-backdrop {
+  --tile-width: clamp(54rem, 100%, 100rem);
+  --field-height: min(100vh, 64rem);
+  --field-height: min(100svh, 64rem);
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  pointer-events: none;
+  z-index: -1;
+}
 .contour-backdrop::before {
   content: "";
   position: absolute;
-  inset: -1.25rem;
-  background: url("contours.webp") 85% top / clamp(54rem, 100vw, 100rem) auto repeat;
-  transform-origin: 60% 16rem;
+  inset: 0;
+  background: url("contours.webp") 85% top / var(--tile-width) auto repeat;
 }
-@keyframes contour-drift {
-  from { transform: translate(-8px, 5px); }
-  to { transform: translate(10px, -5px) scale(1.015); }
+.contour-backdrop:has(canvas)::before {
+  top: var(--field-height);
+  background-position-y: calc(0px - var(--field-height));
 }
-@media screen and (prefers-reduced-motion: no-preference) {
-  .contour-backdrop::before { animation: contour-drift 28s ease-in-out -7s infinite alternate paused; }
-  .contour-backdrop.drifting::before { animation-play-state: running; }
+.contour-backdrop canvas {
+  display: block;
+  width: 100%;
+  height: var(--field-height);
 }
 [hidden] { display: none !important; }
 ::selection { background: var(--ink); color: var(--paper); }

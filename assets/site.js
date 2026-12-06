@@ -1,14 +1,3 @@
-const contourBackdrop = document.querySelector('.contour-backdrop');
-
-function syncContourMotion() {
-  contourBackdrop.classList.toggle('drifting', window.scrollY < 1 && !document.hidden);
-}
-
-window.addEventListener('scroll', syncContourMotion, {passive: true});
-document.addEventListener('visibilitychange', syncContourMotion);
-window.addEventListener('pageshow', syncContourMotion);
-syncContourMotion();
-
 // An affine map x ↦ ax + b represents (b, a) in C_n ⋊ ⟨q⟩.
 // The buttons compose on the left: translation adds to b, scaling multiplies a and b.
 const modulusSlider = document.querySelector('#modulus-slider');
