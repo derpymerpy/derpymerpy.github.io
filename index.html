@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#161615">
+  <meta name="description" content="Sunny Guo studies computer science at Carnegie Mellon University, with concentrations in mathematics and machine learning. Selected work includes SGLang on AWS Trainium and a C to x86 compiler.">
+  <meta property="og:title" content="Sunny Guo — Math &amp; Machine Learning">
+  <meta property="og:description" content="Experience, research, and selected projects in computer science.">
+  <meta property="og:type" content="website">
+  <title>Sunny Guo — Math &amp; Machine Learning</title>
+  <link rel="icon" href="assets/favicon.png" type="image/png">
+  <link rel="preload" href="assets/fonts/Crimson-Roman.otf" as="font" type="font/otf" crossorigin>
+  <script src="assets/theme.js"></script>
+  <link rel="stylesheet" href="assets/site.css">
+  <script src="assets/site.js" defer></script>
+</head>
+<body class="portfolio">
+  <div class="contour-backdrop" aria-hidden="true"></div>
+  <svg xmlns="http://www.w3.org/2000/svg" class="symbols" aria-hidden="true">
+    <symbol id="icon-pin" viewBox="0 0 24 24"><path d="M19 10c0 5-7 11-7 11S5 15 5 10a7 7 0 1 1 14 0Z"/><circle cx="12" cy="10" r="2.3"/></symbol>
+    <symbol id="icon-github" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M12 .9a11.1 11.1 0 0 0-3.5 21.6c.55.1.76-.24.76-.53v-2.1c-3.1.67-3.75-1.32-3.75-1.32-.5-1.29-1.24-1.64-1.24-1.64-1.01-.69.08-.68.08-.68 1.12.08 1.7 1.15 1.7 1.15 1 1.7 2.6 1.21 3.25.92.1-.72.4-1.21.71-1.49-2.47-.28-5.06-1.24-5.06-5.5 0-1.22.44-2.22 1.15-3-.12-.28-.5-1.42.1-2.95 0 0 .94-.3 3.05 1.14a10.8 10.8 0 0 1 5.55 0c2.12-1.44 3.05-1.15 3.05-1.15.61 1.54.23 2.68.12 2.96.71.78 1.14 1.78 1.14 3 0 4.27-2.6 5.21-5.08 5.48.4.35.76 1.03.76 2.08v3.1c0 .3.2.64.77.53A11.1 11.1 0 0 0 12 .9Z"/></symbol>
+  </svg>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="masthead">
+    <div class="wrap nav-wrap">
+      <a class="brand" href="#about" aria-label="Sunny Guo, introduction">Sunny Guo</a>
+      <nav aria-label="Main navigation">
+        <a href="#experience">Experience</a>
+        <a href="#projects">Projects</a>
+        <a href="#education">Education</a>
+      </nav>
+      <button class="theme-toggle" type="button" aria-label="Switch to light mode" title="Switch to light mode" hidden>
+        <svg viewBox="0 0 24 24" class="icon" aria-hidden="true">
+          <g class="sun-icon"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M19 5l-1.5 1.5m-11 11L5 19"/></g>
+          <path class="moon-icon" d="M20.6 13.1A8.7 8.7 0 0 1 10.9 3.4a8.7 8.7 0 1 0 9.7 9.7Z"/>
+        </svg>
+      </button>
+    </div>
+  </header>
+  <main id="main" class="wrap">
+    <section class="hero" id="about" aria-labelledby="name">
+      <div class="intro">
+        <div class="location"><svg class="icon" aria-hidden="true"><use href="#icon-pin"/></svg>Pittsburgh, PA</div>
+        <h1 id="name">Sunny Guo</h1>
+        <p class="specialty">Math &amp; machine learning</p>
+        <p class="bio">I study computer science at Carnegie Mellon University. I work on algebra, discrete math, compilers, distributed graph learning, and reinforcement learning on custom hardware.</p>
+        <a class="github-link" href="https://github.com/derpymerpy"><svg class="icon" aria-hidden="true"><use href="#icon-github"/></svg>GitHub</a>
+      </div>
+      <figure class="group-figure" aria-labelledby="group-title">
+        <figcaption>
+          <span id="group-title">Semidirect products</span>
+          <span class="group-name">C<sub id="cyclic-order">13</sub> ⋊ C<sub id="action-order">3</sub></span>
+        </figcaption>
+        <div class="modulus-control" hidden>
+          <label for="modulus-slider">Modulus</label>
+          <input id="modulus-slider" type="range" min="3" max="23" step="1" value="13">
+          <span id="modulus-value" aria-hidden="true">13</span>
+          <span id="affine-map">x ↦ 3x</span>
+        </div>
+        <div class="group-plot" hidden>
+          <svg id="orbit-graph" viewBox="0 0 400 240" role="group" aria-label="Select a residue to trace its orbit under the displayed affine map">
+            <g class="orbit-guides" aria-hidden="true"><circle cx="200" cy="120" r="94"/><circle cx="200" cy="120" r="66"/></g>
+            <g id="orbit-edges" aria-hidden="true"></g>
+            <g id="orbit-points" role="radiogroup" aria-label="Starting residue"></g>
+            <g id="orbit-trace" aria-hidden="true"></g>
+          </svg>
+          <p class="graph-hint">Select a residue to trace its orbit.</p>
+        </div>
+        <div class="group-console" hidden>
+          <output id="product" aria-live="polite" aria-atomic="true">1 → 3 → 9 → 1</output>
+          <div id="group-controls" role="group" aria-label="Compose a transformation after the current map" hidden>
+            <button type="button" id="translate" aria-label="Add one to each output">+ 1</button>
+            <button type="button" id="scale" aria-label="Multiply each output by three">× 3</button>
+            <button type="button" id="group-reset">Reset</button>
+          </div>
+        </div>
+        <noscript><p>The map x ↦ 3x modulo 13 cycles through 1, 3, and 9. Multiplication by 3 has order three and acts on the translations of C₁₃.</p></noscript>
+      </figure>
+    </section>
+
+    <section id="experience" class="section" aria-labelledby="experience-title">
+      <div class="section-heading"><h2 id="experience-title">Experience</h2></div>
+      <ul class="experience-list">
+        <li class="job">
+          <span class="org-mark company-mark hrt" aria-hidden="true"></span>
+          <span class="job-heading"><strong>Hudson River Trading</strong><span>Incoming Algorithm Developer Intern</span></span>
+          <span class="job-meta"><span>Summer 2027</span><span>New York, NY</span></span>
+        </li>
+        <li class="job">
+          <span class="org-mark company-mark annapurna" aria-hidden="true"></span>
+          <span class="job-heading"><strong>Annapurna Labs</strong><span>Machine Learning Engineering Intern · Amazon Web Services</span></span>
+          <span class="job-meta"><span>May – Aug 2026</span><span>Cupertino, CA</span></span>
+        </li>
+        <li class="job">
+          <span class="org-mark mail" aria-hidden="true">M<span>AI</span>L</span>
+          <span class="job-heading"><strong>Mechanical and AI Lab</strong><span>Research Assistant · Carnegie Mellon University</span></span>
+          <span class="job-meta"><span>Sep 2025 – present</span><span>Pittsburgh, PA</span></span>
+        </li>
+        <li class="job">
+          <span class="org-mark company-mark veria" aria-hidden="true"></span>
+          <span class="job-heading"><strong>Veria Labs</strong><span>Software Engineering Intern</span></span>
+          <span class="job-meta"><span>Dec 2025 – Jan 2026</span><span>San Francisco, CA</span></span>
+        </li>
+        <li class="job">
+          <span class="org-mark cmu" aria-hidden="true">CMU</span>
+          <span class="job-heading"><strong>Carnegie Mellon University</strong><span>Teaching Assistant</span></span>
+          <span class="job-meta"><span>Jan 2025 – present</span><span>Pittsburgh, PA</span></span>
+        </li>
+      </ul>
+    </section>
+
+    <section id="projects" class="section" aria-labelledby="projects-title">
+      <div class="section-heading"><h2 id="projects-title">Selected projects</h2></div>
+      <div class="projects">
+        <article class="project">
+          <div class="trainium-plate" aria-hidden="true">
+            <div class="chip-stack"><i></i><i></i><i></i></div>
+            <div class="stack-labels"><span>SGLang + Miles</span><span>Native PyTorch</span><span>AWS Trainium</span></div>
+          </div>
+          <div class="project-body"><p class="project-meta">Annapurna Labs <span>/</span> 2026</p><h3>SGLang on Trainium</h3><p>I used SGLang and Miles to post-train a vision-language model to solve math problems. The full reinforcement learning run used native PyTorch on AWS Trainium chips.</p>
+            <details class="project-notes"><summary>Model and training data<span class="expander" aria-hidden="true"></span></summary><p>I trained Qwen3-VL-2B-Instruct with Group Relative Policy Optimization (GRPO) on the Geo3K and multimodal-open-r1-8k datasets.</p></details>
+          </div>
+        </article>
+        <article class="project">
+          <div class="compiler-plate" aria-hidden="true">
+            <div class="compiler-stage"><b>C</b><span>source</span></div><i class="flow-line"></i>
+            <div class="compiler-stage graph"><div class="graph-drawing"><i></i><i></i><i></i><i></i></div><span>SSA</span></div><i class="flow-line"></i>
+            <div class="compiler-stage"><b>x86</b><span>target</span></div>
+          </div>
+          <div class="project-body"><p class="project-meta">OCaml <span>/</span> 2026</p><h3>C to x86 compiler</h3><p>I built an optimizing compiler with a strict SSA middle end and a maximal cardinality search register allocator. Its generated code reached 92% of GCC -O1’s execution speed.</p>
+            <details class="project-notes"><summary>Compiler optimizations<span class="expander" aria-hidden="true"></span></summary><p>The compiler performs sparse conditional copy propagation, dead code and common subexpression elimination, loop-invariant code motion, inlining, tail-call optimizations, and strength reduction.</p></details>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="education" class="section education" aria-labelledby="education-title">
+      <div class="section-heading"><h2 id="education-title">Education</h2></div>
+      <div class="education-body">
+        <div><p class="project-meta">Expected May 2028</p><h3>Carnegie Mellon University</h3><p>B.S. in Computer Science<br>Concentrations in Mathematics and Machine Learning</p><p class="grade">GPA <strong>4.0 / 4.0</strong></p></div>
+        <div class="education-details"><h4>Selected coursework</h4><p>Compilers, Parallel Algorithms, Complexity Theory, Deep Reinforcement Learning and Control, and Graduate Convex and Discrete Geometry.</p><h4>Mathematics</h4><p>Top 340 nationally on the 2025 Putnam with 33 points. Three-time AIME qualifier.</p></div>
+      </div>
+    </section>
+  </main>
+  <footer><div class="wrap foot-wrap">
+    <div class="footer-name">Sunny Guo</div>
+    <div class="footer-links"><a href="mailto:sunnyg@andrew.cmu.edu">Email</a><a href="https://github.com/derpymerpy">GitHub</a></div>
+  </div></footer>
+</body>
+</html>

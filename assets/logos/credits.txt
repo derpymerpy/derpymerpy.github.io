@@ -1,0 +1,9 @@
+Hudson River Trading primary logo, by Hudson River Trading. The original and this monochrome adaptation are distributed under CC BY-SA 4.0. The lettering was isolated from its orange background and trimmed to fit.
+https://commons.wikimedia.org/wiki/File:HRT_Primary_Logo_-_Full_Color.png
+https://creativecommons.org/licenses/by-sa/4.0/
+
+Annapurna Labs mountain mark. Vector artwork from page 4 of the AWS re:Invent 2023 presentation “Behind-the-scenes look at generative AI infrastructure at Amazon”, cropped to the mountain symbol and adapted for monochrome display.
+https://d1.awsstatic.com/events/Summits/reinvent2023/CMP206_Behind-the-scenes-look-at-generative-AI-infrastructure-at-Amazon.pdf#page=4
+
+Veria Labs bird mark. Bird artwork supplied by Veria Labs, with its background removed for monochrome display.
+https://verialabs.com/favicon-96x96.png
